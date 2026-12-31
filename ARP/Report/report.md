@@ -1,4 +1,4 @@
-# Project 1: Local Network Discovery Analysis (Ethernet & ARP)
+# Local Network Discovery Analysis (Ethernet & ARP)
 
 ## Project Overview
 This project analyzes Address Resolution Protocol (ARP) traffic on a local area network (LAN) using Wireshark to understand Layer 2 device discovery and distinguish normal background traffic from potential scanning behavior.
