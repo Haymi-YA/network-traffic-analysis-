@@ -1,4 +1,4 @@
-# Project 3: TCP Session Lifecycle Analysis
+# TCP Session Lifecycle Analysis
 
 ## Project Overview
 This project analyzes Transmission Control Protocol (TCP) traffic in Wireshark using a sample packet capture to verify the three-way handshake, data transfer, graceful shutdown, and a missing packet artifact.
